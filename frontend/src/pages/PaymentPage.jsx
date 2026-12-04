@@ -3,9 +3,9 @@ import React from 'react'
 const PaymentPage = () => {
   return (
     <div>
-      <head>this is know </head>
+      <head> </head>
 
-      <p>thos is sis unknown</p>
+      <p></p>
     </div>
   )
 }
